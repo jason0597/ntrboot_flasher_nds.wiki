@@ -37,7 +37,7 @@ After that, we get into the main loop, and we start off with a `bool breakCondit
 
 Next, we `DrawString()` our top screen strings, we scan the keys, and we start going through our options.
 
-Pressing down goes down the selection, pressing up goes up the selection, and pressing <B> breaks out of the loop and goes back to the main `menu_lvl1()` menu.
+Pressing down goes down the selection, pressing up goes up the selection, and pressing `<B>` breaks out of the loop and goes back to the main `menu_lvl1()` menu.
 
 After this, we go into where the magic happens, when you press <A> on an option. It first asks you to enter the button combination to proceed, and we do that with `d0k3_buttoncombo()`. I won't go into details on how this works, as it's not written in a clean matter (and there is still room for improvement!), but suffice it to say, *it works*. You can look at it yourself.
 
