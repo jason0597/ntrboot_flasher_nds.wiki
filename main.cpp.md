@@ -1,6 +1,7 @@
 I wrote main to be as lite as possible, however, we can start explaining the `#include`s from here.
 
 `#include <nds.h>` Is going to be included in almost all files because, well, we are writing nds homebrew.
+
 `#include "device.h"` This comes from flashcart_core and is needed to make a `*cart` object for the `Flashcart` class found over at [`device.h`.](https://github.com/ntrteam/flashcart_core/blob/master/device.h#L21) We define this pointer here, and we will pass it along from function to function until the very end where it's needed (`InjectFIRM()` and `DumpFlash()`, I'll get to those in another part of the wiki)
 
 The next two header files are custom made for the program.
