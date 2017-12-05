@@ -5,3 +5,5 @@ This is the place to go to if you want to learn how the code of the program work
 I'm going to be sorting the wiki page order by the order in which the functions are called one after the other, and how deep you get in the function call tree.
 
 So without further ado, let's get straight to it!
+
+[main.cpp](https://github.com/jason0597/ntrboot_flasher_nds/wiki/main.cpp)
