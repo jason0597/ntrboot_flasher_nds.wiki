@@ -13,3 +13,5 @@ The next two header files are custom made for the program.
 One last thing: You may have noticed the `isDevMode` variable. Basically, if you hold START, SELECT and X on bootup, dev mode will be enabled, and then if you wanted to do a dev FIRM flash to your flashcart, the program would detect this and insert the appropriate blowfish key for boot9. I bring no mention to this at all, and keep it as hidden away as possible, because almost no one cares about this and I don't want to introduce more mistakes that noobs could make. If you really want it, it's there, but other than that, we really don't care.
 
 So with that out of the way, let's move on to the next file, which is going to be `menu.cpp`.
+
+[menu.cpp](https://github.com/jason0597/ntrboot_flasher_nds/wiki/menu.cpp)
