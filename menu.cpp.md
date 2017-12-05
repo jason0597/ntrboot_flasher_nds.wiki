@@ -44,4 +44,4 @@ After this, we go into where the magic happens, when you press <A> on an option.
 After that, there are a whole bunch of cases that we choose from, and it all depends on what return we get from line 133. 
 To find out more, let's dig into `nds_platform.cpp`, where the **real** magic happens
 
-
+[nds_platform.cpp](https://github.com/jason0597/ntrboot_flasher_nds/wiki/nds_platform.cpp)
