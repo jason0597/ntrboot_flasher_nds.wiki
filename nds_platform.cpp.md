@@ -1,0 +1,1 @@
+`nds_platform.cpp` is where the actual dumping, injecting, logging is done. It's where the mandatory flashcart_core functions are defined via reopening their namespaces and slotting them in. And it's also just 160 lines, pretty straightforward
