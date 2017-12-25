@@ -14,7 +14,7 @@ This is *identical* to the one from ntrboot_flasher, as shown [here](https://git
 
 `getBlowfishKey()`
 ---
-Just returns the blowfish keys. I just shoved all 3 blowfish keys in `blowfish_keys.h`, and I pull them from there and put them in the returns.
+Just returns the blowfish keys. I just shoved all 3 blowfish keys in `binaries.h`, and I pull them from there and put them in the returns.
 
 
 
