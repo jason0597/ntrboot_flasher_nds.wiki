@@ -39,3 +39,7 @@ There's also this return mechanism which returns an error code if something goes
 `InjectFIRM()`
 ---
 This is another function which is very straightforward.
+First, we try to mount fat; if it fails, we return and it ends here.
+
+Then, we try to open the `.firm` file. If this succeeds, we proceed to try actually reading the file. If reading fails, we return; else, we close the file, unmount fat, and call `injectNtrBoot()`.
+If however opening the file fails, what is going to happen is that the program will fallback on a pre-packaged B9S_NTR that's in `binaries.h`. Note that there is no pre-packaged B9S_NTR_DEV, so we first check `isDevMode`, and if it's true, we return. If `isDevMode` is false, we proceed to injecting ntrboot (first unmounting fat incase it interferes)
