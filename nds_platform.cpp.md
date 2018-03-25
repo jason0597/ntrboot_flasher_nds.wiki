@@ -39,5 +39,8 @@ There's also this return mechanism which returns an error code if something goes
 This is another function which is very straightforward.
 First, we try to mount fat; if it fails, we return and it ends here.
 
-Then, we try to open the `.firm` file. If this succeeds, we proceed to try actually reading the file. If reading fails, we return; else, we close the file, unmount fat, and call `injectNtrBoot()`.
-If however opening the file fails, what is going to happen is that the program will fallback on a pre-packaged B9S_NTR that's in `binaries.h`. Note that there is no pre-packaged B9S_NTR_DEV, so we first check `isDevMode`, and if it's true, we return. If `isDevMode` is false, we proceed to injecting ntrboot (first unmounting fat incase it interferes)
+Then, we try to open the `.firm` file. If this fails, we return an error code. If it succeeds we try reading the file, then we close the file, unmount fat, and call `injectNtrBoot()`.
+Once injection is finished, we delete the array we made and return an ALL_OK.
+
+---
+An important thing to note here is that the internal functions of flashcart_core manage the printouts for us. This means that if you call e.g. `injectNtrBoot()`, the program will not just freeze there waiting for the operation to fininsh. flashcart_core will take care of the printouts mid-flashing so that the program reports back that it's doing some work.
