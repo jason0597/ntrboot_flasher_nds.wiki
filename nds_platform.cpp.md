@@ -25,7 +25,7 @@ This is a straightforward function
 1. unmount fat
 
 Then, we go through this loop where we dump the flash every half a megabyte. We first allocate a 0x80000 array to store the half megabyte, and then:
-1. We start at 0
+1. If it's the first iteration, we start at 0. Else, we append the bytes to the previous write
 1. Read flash into array
 1. `fopen()` backup.bin
 1. Write to backup.bin
