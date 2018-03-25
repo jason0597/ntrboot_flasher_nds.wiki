@@ -4,7 +4,7 @@
 
 `DrawHeader(u16* screen, const char *str, int offset)`
 ---
-Clears the screen, draws a blue rectangle at top, then draws in white characters the string you give it. `offset` is the offset in pixels, so that your string printout is centered
+Clears the screen, draws a blue rectangle at top, then draws in white characters the string you give it. `offset` is the offset in pixels, so that you can center your printout
 
 `DrawInfo(int loglevel)`
 ---
