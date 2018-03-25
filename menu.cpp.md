@@ -12,7 +12,7 @@ Give it a key, and it will enter a while loop and wait for that key to be presse
 
 `void menu_lvl1(Flashcart* cart, bool isDevMode)` 
 ---
-Is where the **main** loop is located at (*main* meaning the menu from which you select your flashcart, the first menu that you see upon booting up the program)
+This is where the **main** loop is located at (*main* meaning the menu from which you select your flashcart, the first menu that you see upon booting up the program)
 
 It declares a new variable which will hold the menu selection that the user has selected with their dpad, which flashcart they have chosen. After that it calls `DrawHeader()` twice, and then `DrawInfo()` (the fact that their order is a bit mixed up is not accidental, `DrawHeader()` clears the screen it is given every time you call it, so, we first draw the top screen header, then call `DrawInfo()` (which doesn't clear the screen), and then we call `DrawHeader()` again for the bottom screen.)
 Next, it prints out all the flashcart information on the bottom screen with the help of `DrawStringF()`, and after that, we are off to the main loop.
