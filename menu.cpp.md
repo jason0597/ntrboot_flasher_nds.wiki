@@ -39,7 +39,7 @@ Next, we `DrawString()` our top screen strings, we scan the keys, and we start g
 
 Pressing down goes down the selection, pressing up goes up the selection, and pressing B breaks out of the loop and goes back to the main `menu_lvl1()` menu.
 
-After this, we go into where the magic happens, when you press <A> on an option. It first asks you to enter the button combination to proceed, and we do that with `d0k3_buttoncombo()`. I won't go into details on how this works, as it's not written in a clean matter (and there is still room for improvement!), but suffice it to say, *it works*. You can look at it yourself.
+After this, we go into where the magic happens, when you press A on an option. It first asks you to enter the button combination to proceed, and we do that with `d0k3_buttoncombo()`. I won't go into details on how this works, as it's not written in a clean matter (and there is still room for improvement!), but suffice it to say, *it works*. You can look at it yourself.
 
 After that, there are a whole bunch of cases that we choose from, and it all depends on what return we get from line 133. 
 To find out more, let's dig into `nds_platform.cpp`, where the **real** magic happens
