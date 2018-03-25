@@ -1,4 +1,4 @@
-`nds_platform.cpp` is where the actual dumping, injecting, logging is done. It's where the mandatory flashcart_core functions are defined via reopening their namespaces and slotting them in. And it's also just 180 lines, pretty straightforward.
+`nds_platform.cpp` is where the actual dumping, injecting, logging is done. It's where the mandatory flashcart_core functions are defined via reopening their namespaces and slotting them in. And it's also just 160 lines, pretty straightforward.
 
 First up, we reopen up the flashcart_core::platform namespace to define `showProgress()`, `logMessage()` and `getBlowfishKey()`, the 3 functions that you need to define in order to make flashcart_core work. 
 
