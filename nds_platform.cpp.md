@@ -15,7 +15,7 @@ This is *identical* to the one from ntrboot_flasher, as shown [here](https://git
 `getBlowfishKey()`
 ---
 Just returns the blowfish keys. I just shoved all 3 blowfish keys in `binaries.h`, and I pull them from there and put them in the returns.    
-[Here's what I used to extract the `.bin`s to hex arrays](https://pastebin.com/AEK16b0H)
+[Here's what I used to extract the `.bin`s to hex arrays](https://github.com/jason0597/A9K11AIO/tree/master/bin2text)
 
 
 
