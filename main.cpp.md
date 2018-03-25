@@ -6,7 +6,7 @@ I wrote main to be as lite as possible, however, we can start explaining the `#i
 
 The next two header files are custom made for the program.
 
-`#include "ui.h"` is needed for calling `ui.cpp` functions. `ui.cpp` was written with a primary focus on graphics and drawing, and just in general, things that are (nearly) completely independent from anything ntrboot related. What this file includes is things like `DrawString()`, `DrawHeader()` (for drawing those blue rectangles at the top of the screen), `DrawInfo()` (for drawing the grey rectangle at the bottom which shows the flashcart_core version and the ntrboot_flasher_nds version), and `d0k3_buttoncombo()` (which prints out the button combination unlock sequence with the dpad, named after d0k3 for coming up with the concept)
+`#include "ui.h"` is needed for calling `ui.cpp` functions. `ui.cpp` was written with a primary focus on graphics and drawing, and just in general, things that are (nearly) completely independent from anything ntrboot related. What this file includes is things like `DrawString()`, `DrawHeader()` (for drawing those blue rectangles at the top of the screen), and `DrawInfo()` (for drawing the grey rectangle at the bottom which shows the flashcart_core version and the ntrboot_flasher_nds version).
 
 `#include "menu.h"` is where the two main loops are. As you know, the program is split up into two main parts; those are the main menu from where you select your flashcart, and the deeper menu from where you select what to do with your flashcart. I named these `menu_lvl1()` and `menu_lvl2()` appropriately, and `menu_lvl1()` will later call `menu_lvl2()` appropriately.
 
