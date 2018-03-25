@@ -33,7 +33,7 @@ This may seem like a very big function but it's actually quite simple.
 
 We first redraw the top screen header because now we want it to show the flashcart's name, not a generic "Select your flashcart" message. In the process of redrawing the header, we also clear the top screen. We don't clear the bottom screen because it's nice to still have the flashcart information available.
 
-After that, we get into the main loop, and we start off with a `bool breakCondition = false` and a `while (!breakCondition)`. The reason for this is because we want to be able to break out of the while loop from inside a case statement, where typing `break;` would just break out of the case, not the parent loop.`
+After that, we get into the main loop, and we start off with a `bool breakCondition = false` and a `while (!breakCondition)`. The reason for this is because we want to be able to break out of the while loop from inside a case statement, where typing `break;` would just break out of the case, not the parent loop.
 
 Next, we `DrawString()` our top screen strings, we scan the keys, and we start going through our options.
 
@@ -41,7 +41,7 @@ Pressing down goes down the selection, pressing up goes up the selection, and pr
 
 After this, we go into where the magic happens, when you press A on an option. It first asks you to enter the button combination to proceed, and we do that with `d0k3_buttoncombo()`. I won't go into details on how this works, as it's not written in a clean matter (and there is still room for improvement!), but suffice it to say, *it works*. You can look at it yourself.
 
-After that, there are a whole bunch of cases that we choose from, and it all depends on what return we get from line 133. 
+After that, there are a whole bunch of cases that we choose from, and it all depends on what return we get from `InjectFIRM()` or `DumpFlash()`. 
 To find out more, let's dig into `nds_platform.cpp`, where the **real** magic happens
 
 [nds_platform.cpp](https://github.com/jason0597/ntrboot_flasher_nds/wiki/nds_platform.cpp)
