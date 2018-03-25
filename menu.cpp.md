@@ -8,7 +8,7 @@ Will print out the red and scary boot message that tells noobs what to do if the
 
 `void WaitPress(u32 KEY)` 
 ---
-Give it a key, and it will enter a while loop and wait for that key to be pressed. Pretty simple.\
+Give it a key, and it will enter a while loop and wait for that key to be pressed. Pretty simple.
 
 `void menu_lvl1(Flashcart* cart, bool isDevMode)` 
 ---
