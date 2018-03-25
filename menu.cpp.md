@@ -33,7 +33,7 @@ This may seem like a very big function but it's actually quite simple.
 
 We first redraw the top screen header because now we want it to show the flashcart's name, not a generic "Select your flashcart" message. In the process of redrawing the header, we also clear the top screen. We don't clear the bottom screen because it's nice to still have the flashcart information available.
 
-After that, we get into the main loop, and we start off with a `bool breakCondition = false` and a `while (!breakCondition)`. The reason for this is because we want to be able to break out of the while loop while in case statements, where typing `break;` would just break out of the case, not the parent loop.`
+After that, we get into the main loop, and we start off with a `bool breakCondition = false` and a `while (!breakCondition)`. The reason for this is because we want to be able to break out of the while loop from inside a case statement, where typing `break;` would just break out of the case, not the parent loop.`
 
 Next, we `DrawString()` our top screen strings, we scan the keys, and we start going through our options.
 
