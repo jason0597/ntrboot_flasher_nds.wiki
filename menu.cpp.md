@@ -25,7 +25,7 @@ You can press any of **4** buttons; KEY_UP, KEY_DOWN, KEY_Y, and KEY_A. Up and d
 
 The reason why `global_loglevel` is named `global` is because it is actually a global variable declared as `extern` in `ui.h`. I chose `ui.h` because it happened to be a header file that was included by both `menu.cpp` (from where you actually change the loglevel), and `nds_platform.cpp` (where it's actually needed by flashcart_core's `logMessage()`)
 
-Once the user presses <A>, `if (keysDown() & KEY_A)` succeeds and then it proceeds to init the card via `card.state(NTRState::Key2)` and `cart->initialize(&card)`. We of course have an if statement at line 79 to determine whether the card init was sucessful or not, and if it wasn't, then the program would inform the user that flashcart setup failed, wait for them to press <B>, and then break out of whatever if statements we were in, to the closing bracket of the while loop so that we start re-iterating the while loop. If however flashcart setup *was* sucessful, then we execute `menu_lvl2()`.
+Once the user presses the A key, `if (keysDown() & KEY_A)` succeeds and then it proceeds to init the card via `card.state(NTRState::Key2)` and `cart->initialize(&card)`. We of course have an if statement at line 79 to determine whether the card init was sucessful or not, and if it wasn't, then the program would inform the user that flashcart setup failed, wait for them to press <B>, and then break out of whatever if statements we were in, to the closing bracket of the while loop so that we start re-iterating the while loop. If however flashcart setup *was* sucessful, then we execute `menu_lvl2()`.
 
 `void menu_lvl2(Flashcart* cart, bool isDevMode)`
 ---
